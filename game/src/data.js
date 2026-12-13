@@ -52,6 +52,9 @@ export const CARDS = [
   { id:'greed', name:'Dragon Greed', cost:1, type:'Skill', rarity:'Rare', icon:'🐲', text:'Gain 30 Gold. Draw 1. Exhaust.', fx:{gold:30,draw:1,exhaust:1}, up:{text:'Gain 45 Gold. Draw 2. Exhaust.', fx:{gold:45,draw:2,exhaust:1}} },
   { id:'immolate', name:'Immolate', cost:2, type:'Attack', rarity:'Rare', icon:'☀', text:'Deal 21. Kindling: deal 12 to ALL.', fx:{dmg:21}, kindling:{aoe:12}, up:{text:'Deal 28. Kindling: deal 16 to ALL.', fx:{dmg:28}, kindling:{aoe:16}} },
   { id:'timewarp', name:'Ember Echo', cost:1, type:'Skill', rarity:'Rare', icon:'⏳', text:'Draw 3. Gain 1 Energy. Exhaust.', fx:{draw:3,energy:1,exhaust:1}, up:{text:'Draw 4. Gain 1 Energy. Exhaust.', fx:{draw:4,energy:1,exhaust:1}} },
+  { id:'bargain', name:'Ashen Bargain', cost:0, type:'Skill', rarity:'Uncommon', icon:'🤝', text:'Lose 4 HP. Draw 3. Gain 1 Energy. Exhaust.', fx:{loseHp:4,draw:3,energy:1,exhaust:1}, up:{text:'Lose 3 HP. Draw 3. Gain 1 Energy. Exhaust.', fx:{loseHp:3,draw:3,energy:1,exhaust:1}} },
+  { id:'cindershield', name:'Cinder Shield', cost:1, type:'Skill', rarity:'Common', icon:'♨', text:'Gain 7 Block. Apply 2 Ember to ALL.', fx:{block:7,emberAll:2}, up:{text:'Gain 10 Block. Apply 3 Ember to ALL.', fx:{block:10,emberAll:3}} },
+  { id:'lastember', name:'Last Ember', cost:1, type:'Attack', rarity:'Rare', icon:'🕯', text:'Deal 9. Kindling: deal 18 to ALL.', fx:{dmg:9}, kindling:{aoe:18}, up:{text:'Deal 13. Kindling: deal 24 to ALL.', fx:{dmg:13}, kindling:{aoe:24}} },
   // ---- curses / status (never drafted, inflicted) ----
   { id:'ash', name:'Ash', cost:1, type:'Curse', rarity:'Curse', icon:'🌫', text:'Unplayable. Burn it for free.', fx:{}, unplayable:1 },
   { id:'wound', name:'Wound', cost:1, type:'Curse', rarity:'Curse', icon:'🩸', text:'Unplayable. Burn it for free.', fx:{}, unplayable:1 },
